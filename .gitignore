@@ -5,6 +5,9 @@ dist/
 build/
 .eggs/
 *.egg
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
 
 # Virtual environments
 ins-venv/
@@ -14,7 +17,9 @@ venv/
 # Logs
 logs/*.csv
 logs/*.log
+logs/*.jsonl
 logs/*.txt
+results/sitl_logs/
 !logs/.gitkeep
 
 # IDE

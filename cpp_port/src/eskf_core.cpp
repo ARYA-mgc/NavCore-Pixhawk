@@ -447,9 +447,9 @@ bool ESKFCore::initialize_from_sensors(const Eigen::MatrixXd& accel_samples,
     double g_norm = accel_mean.norm();
     if (g_norm < 5.0 || g_norm > 15.0) return false;
 
-    // Roll and pitch from gravity
-    double roll  = std::atan2(accel_mean(1), accel_mean(2));
-    double pitch = std::atan2(-accel_mean(0),
+    // Roll and pitch from gravity (NED body resting specific force f = R^T * [0, 0, -g])
+    double roll  = std::atan2(-accel_mean(1), -accel_mean(2));
+    double pitch = std::atan2(accel_mean(0),
                    std::sqrt(accel_mean(1)*accel_mean(1) +
                              accel_mean(2)*accel_mean(2)));
 

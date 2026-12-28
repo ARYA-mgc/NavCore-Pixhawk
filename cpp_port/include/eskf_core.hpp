@@ -151,7 +151,7 @@ public:
     void update_gps(double lat, double lon, double alt, double hdop = 1.0);
 
     /**
-     * @brief Zero velocity update — forces v=[0,0,0].
+     * @brief Zero velocity update - forces v=[0,0,0].
      */
     void update_zupt();
 

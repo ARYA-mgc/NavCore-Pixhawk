@@ -1,26 +1,25 @@
-# config/noise_params.yaml
-# ─────────────────────────────────────────────────────────────
-# Sensor noise configuration for Pixhawk Cube Orange
-# Edit these values after running IMU calibration in Mission Planner.
-#
-# Tuning rules (from imu_noise_params.m comments):
-#   - Position drifts vertically  → decrease baro.std
-#   - Yaw oscillates              → increase mag.std
-#   - Position drifts overall     → decrease imu.accel_std
-#   - Attitude drifts             → decrease imu.gyro_std
-# ─────────────────────────────────────────────────────────────
+# Sensor noise configuration for universal UAV navigation.
+# Override or tune automatically using matlab/tuning/tuneNavCoreParameters.m.
 
 imu:
-  # ICM-42688-P on Cube Orange
-  accel_std:      0.05     # m/s²   accelerometer white noise σ
-  accel_bias_std: 0.02     # m/s²   bias instability
-  gyro_std:       0.005    # rad/s  gyroscope white noise σ
-  gyro_bias_std:  0.001    # rad/s  bias instability
+  accel_std: 0.05          # m/s^2 accelerometer white noise std
+  accel_bias_std: 0.02     # m/s^2 accelerometer bias instability
+  accel_bias_tau: 300.0    # s accelerometer Gauss-Markov correlation time
+  accel_bias_limit: 2.0    # m/s^2 maximum accel bias clamp
+  gyro_std: 0.005          # rad/s gyroscope white noise std
+  gyro_bias_std: 0.001     # rad/s gyroscope bias instability
+  gyro_bias_tau: 300.0     # s gyroscope Gauss-Markov correlation time
+  gyro_bias_limit: 0.1     # rad/s maximum gyro bias clamp
 
 baro:
-  # MS5611-01BA03
-  std:  0.30               # m      altitude noise (RMS under vibration)
+  std: 0.30                # m barometer altitude white noise std
 
 mag:
-  # RM3100 external magnetometer
-  std:  0.02               # rad    (~1.1°) yaw noise after calibration
+  std: 0.02                # rad magnetometer yaw white noise std
+
+gps:
+  pos_std: 1.50            # m horizontal GNSS position std at HDOP=1.0
+  vel_std: 0.10            # m/s GNSS velocity std
+
+flow:
+  std: 0.25                # m/s optical flow velocity std

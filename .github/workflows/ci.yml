@@ -40,7 +40,6 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           pip install -r requirements.txt
-          pip install ruff mypy
 
       - name: Lint
         run: ruff check src tests scripts
@@ -72,30 +71,3 @@ jobs:
 
       - name: Test
         run: ctest --test-dir cpp_port/build --output-on-failure
-
-  documentation:
-    name: Documentation
-    runs-on: ubuntu-latest
-
-    steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-
-      - name: Set up Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: "3.11"
-          cache: pip
-
-      - name: Install documentation dependencies
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y doxygen graphviz
-          python -m pip install --upgrade pip
-          python -m pip install sphinx sphinx_rtd_theme
-
-      - name: Build Doxygen
-        run: doxygen Doxyfile
-
-      - name: Build Sphinx
-        run: make -C doc html

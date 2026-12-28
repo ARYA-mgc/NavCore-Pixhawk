@@ -1,0 +1,26 @@
+{
+  "vehicle": "hexacopter",
+  "mission": "figure8",
+  "wall_time_s": 58.17,
+  "training": {
+    "episodes": 6,
+    "mean_filter_return": -445.5168853287077,
+    "mean_guidance_return": -1271.4840059259045,
+    "mean_eskf_rmse_m": 0.6325147406921089,
+    "mean_dr_rmse_m": 8.72516558670366,
+    "final_mbl_loss": 0.9171269834041595,
+    "checkpoint_dir": "models"
+  },
+  "sitl_metrics": {
+    "duration_s": 24.990000000001107,
+    "eskf_rmse_m": 0.5989426160193493,
+    "eskf_max_err_m": 1.1745343432916338,
+    "eskf_rpe_rmse_m": 0.10942362463923043,
+    "dr_rmse_m": 13.172840656034731,
+    "improvement_pct": 95.45320078137466
+  },
+  "mean_nees": 17.93867412683239,
+  "system_pipeline_initialized": true,
+  "system_imu_count": 300,
+  "plot_path": "results\\sitl_navigation_report.png"
+}

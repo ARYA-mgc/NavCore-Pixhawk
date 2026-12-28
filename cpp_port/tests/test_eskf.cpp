@@ -281,7 +281,7 @@ void test_reset()
 
 int main()
 {
-    std::cout << "NavCore ESKF C++ Port — Full Test Suite\n";
+    std::cout << "NavCore ESKF C++ Port - Full Test Suite\n";
     std::cout << "========================================\n";
 
     test_construction();

@@ -1,0 +1,24 @@
+# Auto-tuned sensor noise parameters from UAV Toolbox + fmincon
+
+imu:
+  accel_std: 0.167833
+  accel_bias_std: 0.005000
+  accel_bias_tau: 300.0
+  accel_bias_limit: 2.0
+  gyro_std: 0.005149
+  gyro_bias_std: 0.001000
+  gyro_bias_tau: 300.0
+  gyro_bias_limit: 0.1
+
+baro:
+  std: 0.146831
+
+mag:
+  std: 0.091210
+
+gps:
+  pos_std: 1.500000
+  vel_std: 0.10
+
+flow:
+  std: 0.250000

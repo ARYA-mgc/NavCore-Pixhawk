@@ -1,0 +1,67 @@
+# Universal drone vehicle profiles for navigation, MBL dynamics, and RL control.
+# Supports multirotors and VTOL fixed-wing platforms through a uniform schema.
+
+vehicles:
+  quadcopter:
+    airframe_type: multirotor
+    mass_kg: 1.5
+    drag_coeffs_xyz: [0.22, 0.22, 0.38]
+    max_horiz_vel_mps: 12.0
+    max_vert_vel_mps: 5.0
+    max_tilt_deg: 35.0
+    max_yaw_rate_radps: 2.0
+    motor_tau_s: 0.04
+    vib_baseline: 0.08
+    imu_channels: 2
+    has_baro: true
+    has_mag: true
+    has_gps: true
+    has_flow_range: true
+
+  hexacopter:
+    airframe_type: multirotor
+    mass_kg: 3.2
+    drag_coeffs_xyz: [0.35, 0.35, 0.55]
+    max_horiz_vel_mps: 15.0
+    max_vert_vel_mps: 6.0
+    max_tilt_deg: 32.0
+    max_yaw_rate_radps: 1.5
+    motor_tau_s: 0.06
+    vib_baseline: 0.10
+    imu_channels: 3
+    has_baro: true
+    has_mag: true
+    has_gps: true
+    has_flow_range: true
+
+  octocopter:
+    airframe_type: multirotor
+    mass_kg: 6.5
+    drag_coeffs_xyz: [0.55, 0.55, 0.85]
+    max_horiz_vel_mps: 14.0
+    max_vert_vel_mps: 4.5
+    max_tilt_deg: 28.0
+    max_yaw_rate_radps: 1.2
+    motor_tau_s: 0.08
+    vib_baseline: 0.14
+    imu_channels: 3
+    has_baro: true
+    has_mag: true
+    has_gps: true
+    has_flow_range: false
+
+  fixed_wing_vtol:
+    airframe_type: vtol
+    mass_kg: 4.0
+    drag_coeffs_xyz: [0.18, 0.45, 0.60]
+    max_horiz_vel_mps: 24.0
+    max_vert_vel_mps: 7.0
+    max_tilt_deg: 45.0
+    max_yaw_rate_radps: 1.0
+    motor_tau_s: 0.07
+    vib_baseline: 0.12
+    imu_channels: 3
+    has_baro: true
+    has_mag: true
+    has_gps: true
+    has_flow_range: false

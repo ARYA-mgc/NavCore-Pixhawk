@@ -1,11 +1,8 @@
-#!/usr/bin/env python3
-# Pytest fixtures.
-# Test configuration boilerplate.
+"""Pytest path configuration."""
 
-"""Shared fixtures and markers for the NavCore test suite."""
+import sys
+from pathlib import Path
 
-
-def pytest_configure(config):
-    config.addinivalue_line(
-        "markers", "slow: marks tests as slow (deselect with '-m \"not slow\"')"
-    )
+SRC_PATH = str(Path(__file__).resolve().parents[1] / "src")
+if SRC_PATH not in sys.path:
+    sys.path.insert(0, SRC_PATH)

@@ -1,0 +1,25 @@
+{
+  "trajectoryType": "figure8",
+  "sampleRateHz": 50,
+  "durationS": 20,
+  "finalSimTimeS": 20,
+  "numRecords": 1001,
+  "platformsLoaded": 1,
+  "sensorsLoaded": 2,
+  "sceneObjectsLoaded": 5,
+  "gpsFixCount": 75,
+  "insUpdateCount": 1001,
+  "gpsOutageWindowS": [
+    8,
+    13
+  ],
+  "maxSpeedMs": 4.1406553675917523,
+  "maxAltitudeM": 12,
+  "drRmseM": 10.092195359202613,
+  "baseEskfRmseM": 2.6986395276776043,
+  "eskfMblRlRmseM": 1.8997811261636817,
+  "driftReductionPct": 81.175739682532424,
+  "sessionPath": "C:\\Users\\ARYA MGC\\Downloads\\NavCore-Pixhawk-main\\matlab\\navcore_uav_session.mat",
+  "plotPath": "C:\\Users\\ARYA MGC\\Downloads\\NavCore-Pixhawk-main\\results\\uav_scenario_designer_output.png",
+  "summaryPath": "C:\\Users\\ARYA MGC\\Downloads\\NavCore-Pixhawk-main\\results\\uav_scenario_app_summary.json"
+}
